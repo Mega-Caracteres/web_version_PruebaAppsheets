@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi AppSheet - Acceso</title>
+  <style>
+    /* Estilos generales */
+    body {
+      margin: 0;
+      background-color: #121212;
+      color: #e0e0e0;
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: clamp(1.8em, 4vw, 2.6em);
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+
+    p {
+      font-size: clamp(1em, 2.5vw, 1.2em);
+      color: #b0b0b0;
+      max-width: 600px;
+      line-height: 1.6;
+      margin-bottom: 40px;
+    }
+
+    /* Botón animado */
+    .btn-app {
+      display: inline-block;
+      background: linear-gradient(45deg, #ff6f00, #ff9800);
+      color: #fff;
+      font-size: 1.2em;
+      font-weight: bold;
+      padding: 14px 32px;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(255, 152, 0, 0.4);
+    }
+
+    .btn-app:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(255, 152, 0, 0.6);
+    }
+
+    /* Pie de página */
+    footer {
+      margin-top: 50px;
+      font-size: 0.9em;
+      color: #777;
+    }
+
+    /* Animación sutil */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1, p, .btn-app, footer {
+      animation: fadeIn 0.8s ease forwards;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>📱 Mi Aplicación AppSheet</h1>
+  <p>Accedé a tu aplicación desde cualquier dispositivo.  
+     Hacé clic en el botón de abajo para abrirla en una nueva pestaña.</p>
+
+  <a class="btn-app" href="https://www.appsheet.com/start/c3f3d917-2b34-4dad-8d79-0a458a3795ff?platform=desktop#appName=App_v10-629986911&vss=H4sIAAAAAAAAA6WOMQ7CMBAE_7K1X-AWUUQIGhANpjD2RbJI7Ch2ApHlv3MhIOqI8uY0u5sxOnockzZ3yEv-XTuaIJEVTlNHClJhE3zqQ6MgFA66XWDlnXFBoaBcxddOFCHzGln-0yzgLPnkakf9nDR7nPCx-D07DBYDRaAdkr419J7KRinM6mCGSPbMM1bXx8pvn532dh8sB9a6iVReRJweZFsBAAA=&view=Inicio" target="_blank">
+    🚀 Abrir App
+  </a>
+
+  <footer>
+    Desarrollado con <strong>AppSheet</strong> • Integración personalizada en HTML
+  </footer>
+
+</body>
+</html>
